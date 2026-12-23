@@ -21,7 +21,7 @@ type: Feature
 
 **Como:** Desarrollador Java.
 
-**Quiero:** Crear un proyecto llamado `ProyectoMantenedorUsuariosJDBC` que permita administrar los usuarios almacenados en una base de datos mediante operaciones CRUD.
+**Quiero:** Crear un proyecto llamado `AdministrarUsuarios` que permita administrar los usuarios almacenados en una base de datos mediante operaciones CRUD.
 
 **Para:** Gestionar la información de los usuarios de manera sencilla, aplicando los conceptos de JDBC, conexión a bases de datos, patrón repositorio y programación orientada a objetos.
 
@@ -136,7 +136,7 @@ Esta tarea se considerará terminada y lista para revisión únicamente cuando s
 
 ### Implementación
 
-- [ ] Se crea correctamente el proyecto `ProyectoMantenedorUsuariosJDBC`.
+- [ ] Se crea correctamente el proyecto `AdministrarUsuarios`.
 - [ ] Se implementa la tabla `usuarios` utilizando el esquema DDL proporcionado.
 - [ ] Se implementa la clase modelo `Usuario` con sus respectivos atributos, constructores y métodos de acceso.
 - [ ] Se implementa la clase `ConexionBaseDatos` para gestionar la conexión mediante JDBC.
